@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admissions – Greenwood Academy</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-info">
+        <span>📞 +1 (555) 234-5678</span>
+        <span>✉️ admissions@greenwoodacademy.edu</span>
+        <span>📍 123 Education Lane, Springfield</span>
+      </div>
+      <span>Academic Year 2025–2026</span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🎓</div>
+        <div class="logo-text">
+          <div class="school-name">Greenwood Academy</div>
+          <div class="school-tagline">Excellence in Education</div>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="students.html">Students</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- Page Hero -->
+  <div class="page-hero">
+    <div class="container">
+      <h1>📋 Student Admissions</h1>
+      <p>Apply online for enrolment at Greenwood Academy – fill in the form below and we will be in touch within 3 business days</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Admissions</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admissions Info Strip -->
+  <div class="adm-info-strip">
+    <div class="container">
+      <div class="adm-info-grid">
+        <div class="adm-info-item">
+          <span class="adm-info-icon">📅</span>
+          <div>
+            <strong>Application Period</strong>
+            <span>January – May each year</span>
+          </div>
+        </div>
+        <div class="adm-info-item">
+          <span class="adm-info-icon">🏫</span>
+          <div>
+            <strong>Grades Available</strong>
+            <span>Grade 1 – Grade 12</span>
+          </div>
+        </div>
+        <div class="adm-info-item">
+          <span class="adm-info-icon">⏱️</span>
+          <div>
+            <strong>Response Time</strong>
+            <span>Within 3 business days</span>
+          </div>
+        </div>
+        <div class="adm-info-item">
+          <span class="adm-info-icon">📞</span>
+          <div>
+            <strong>Enquiries</strong>
+            <span>+1 (555) 234-5690</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Form -->
+  <section class="adm-section">
+    <div class="container">
+      <div class="adm-layout">
+
+        <!-- Main Form -->
+        <div class="adm-form-wrap">
+          <form id="admissionsForm" novalidate>
+
+            <!-- Step 1: Student Information -->
+            <div class="adm-card">
+              <div class="adm-card-header">
+                <span class="adm-step-badge">1</span>
+                <h2>Student Information</h2>
+              </div>
+              <div class="adm-card-body">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="studentFirstName">First Name <span class="req">*</span></label>
+                    <input type="text" id="studentFirstName" name="studentFirstName" placeholder="e.g. Sarah" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="studentLastName">Last Name <span class="req">*</span></label>
+                    <input type="text" id="studentLastName" name="studentLastName" placeholder="e.g. Johnson" required />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="dob">Date of Birth <span class="req">*</span></label>
+                    <input type="date" id="dob" name="dob" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="gender">Gender <span class="req">*</span></label>
+                    <select id="gender" name="gender" required>
+                      <option value="">— Select —</option>
+                      <option>Male</option>
+                      <option>Female</option>
+                      <option>Prefer not to say</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="nationality">Nationality <span class="req">*</span></label>
+                    <input type="text" id="nationality" name="nationality" placeholder="e.g. American" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="religion">Religion (optional)</label>
+                    <input type="text" id="religion" name="religion" placeholder="e.g. Christian" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="address">Home Address <span class="req">*</span></label>
+                  <input type="text" id="address" name="address" placeholder="Street address, city, state, ZIP" required />
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Academic Information -->
+            <div class="adm-card">
+              <div class="adm-card-header">
+                <span class="adm-step-badge">2</span>
+                <h2>Academic Information</h2>
+              </div>
+              <div class="adm-card-body">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="gradeApplying">Grade Applying For <span class="req">*</span></label>
+                    <select id="gradeApplying" name="gradeApplying" required>
+                      <option value="">— Select Grade —</option>
+                      <option>Grade 1</option>
+                      <option>Grade 2</option>
+                      <option>Grade 3</option>
+                      <option>Grade 4</option>
+                      <option>Grade 5</option>
+                      <option>Grade 6</option>
+                      <option>Grade 7</option>
+                      <option>Grade 8</option>
+                      <option>Grade 9</option>
+                      <option>Grade 10</option>
+                      <option>Grade 11</option>
+                      <option>Grade 12</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="academicYear">Academic Year <span class="req">*</span></label>
+                    <select id="academicYear" name="academicYear" required>
+                      <option value="">— Select Year —</option>
+                      <option>2025–2026</option>
+                      <option>2026–2027</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="prevSchool">Previous School Name <span class="req">*</span></label>
+                    <input type="text" id="prevSchool" name="prevSchool" placeholder="e.g. Springfield Elementary" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="prevGrade">Last Grade Completed <span class="req">*</span></label>
+                    <select id="prevGrade" name="prevGrade" required>
+                      <option value="">— Select Grade —</option>
+                      <option>Kindergarten</option>
+                      <option>Grade 1</option>
+                      <option>Grade 2</option>
+                      <option>Grade 3</option>
+                      <option>Grade 4</option>
+                      <option>Grade 5</option>
+                      <option>Grade 6</option>
+                      <option>Grade 7</option>
+                      <option>Grade 8</option>
+                      <option>Grade 9</option>
+                      <option>Grade 10</option>
+                      <option>Grade 11</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="prevGpa">Most Recent GPA / Average Grade (if known)</label>
+                  <input type="text" id="prevGpa" name="prevGpa" placeholder="e.g. 3.8 / 90%" />
+                </div>
+                <div class="form-group">
+                  <label for="specialNeeds">Special Educational Needs or Medical Conditions (optional)</label>
+                  <textarea id="specialNeeds" name="specialNeeds" rows="3" placeholder="Please describe any learning support requirements or medical conditions we should be aware of…"></textarea>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Parent / Guardian Information -->
+            <div class="adm-card">
+              <div class="adm-card-header">
+                <span class="adm-step-badge">3</span>
+                <h2>Parent / Guardian Information</h2>
+              </div>
+              <div class="adm-card-body">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="parentFirstName">First Name <span class="req">*</span></label>
+                    <input type="text" id="parentFirstName" name="parentFirstName" placeholder="e.g. Michael" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="parentLastName">Last Name <span class="req">*</span></label>
+                    <input type="text" id="parentLastName" name="parentLastName" placeholder="e.g. Johnson" required />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="relationship">Relationship to Student <span class="req">*</span></label>
+                    <select id="relationship" name="relationship" required>
+                      <option value="">— Select —</option>
+                      <option>Father</option>
+                      <option>Mother</option>
+                      <option>Legal Guardian</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="parentPhone">Phone Number <span class="req">*</span></label>
+                    <input type="tel" id="parentPhone" name="parentPhone" placeholder="+1 (555) 000-0000" required />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="parentEmail">Email Address <span class="req">*</span></label>
+                    <input type="email" id="parentEmail" name="parentEmail" placeholder="parent@example.com" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="parentOccupation">Occupation (optional)</label>
+                    <input type="text" id="parentOccupation" name="parentOccupation" placeholder="e.g. Engineer" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4: Documents & Declaration -->
+            <div class="adm-card">
+              <div class="adm-card-header">
+                <span class="adm-step-badge">4</span>
+                <h2>Documents &amp; Declaration</h2>
+              </div>
+              <div class="adm-card-body">
+                <p class="adm-note">Please bring the following originals and photocopies to the school office after your application is approved:</p>
+                <ul class="doc-checklist">
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="doc_birth" required />
+                      <span>Birth Certificate of the student</span>
+                      <span class="req">*</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="doc_report" required />
+                      <span>Most recent school report / transcripts</span>
+                      <span class="req">*</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="doc_id" required />
+                      <span>Parent / Guardian national ID or passport copy</span>
+                      <span class="req">*</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="doc_photo" required />
+                      <span>Recent passport-size photographs of the student (×2)</span>
+                      <span class="req">*</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="doc_transfer" />
+                      <span>Transfer certificate from previous school (if applicable)</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" name="doc_medical" />
+                      <span>Medical / immunisation records (if applicable)</span>
+                    </label>
+                  </li>
+                </ul>
+
+                <div class="form-group" style="margin-top:24px;">
+                  <label class="checkbox-label declaration-check">
+                    <input type="checkbox" id="declaration" name="declaration" required />
+                    <span>I confirm that all the information provided in this application is accurate and complete to the best of my knowledge. I understand that providing false information may result in the application being rejected or enrolment being revoked. <span class="req">*</span></span>
+                  </label>
+                </div>
+
+                <div class="form-group">
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="newsletter" name="newsletter" />
+                    <span>I would like to receive school news and updates by email.</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <div class="adm-submit-row">
+              <p class="adm-required-note"><span class="req">*</span> Required fields</p>
+              <button type="submit" class="btn btn-primary adm-submit-btn">Submit Application →</button>
+            </div>
+
+            <!-- Success Message -->
+            <div class="adm-success" id="admSuccess">
+              <div class="adm-success-icon">✅</div>
+              <h3>Application Submitted Successfully!</h3>
+              <p>Thank you for applying to <strong>Greenwood Academy</strong>. We have received your application and will review it within <strong>3 business days</strong>. A confirmation will be sent to the email address you provided.</p>
+              <p>For urgent enquiries, please call <strong>+1 (555) 234-5690</strong> or email <a href="mailto:admissions@greenwoodacademy.edu">admissions@greenwoodacademy.edu</a>.</p>
+              <a href="index.html" class="btn btn-primary" style="margin-top:16px;">Return to Homepage</a>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="adm-sidebar">
+
+          <div class="sidebar-card">
+            <h3>📋 Admission Requirements</h3>
+            <ul class="adm-req-list">
+              <li>Student must meet the minimum age for the grade applied</li>
+              <li>Satisfactory academic performance in the previous school year</li>
+              <li>Completion of all required documents</li>
+              <li>Entrance assessment may be required for Grades 6–12</li>
+              <li>Payment of the non-refundable application fee</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card" style="margin-top:24px;">
+            <h3>📅 Key Dates 2026</h3>
+            <div class="event-list">
+              <div class="event-item">
+                <div class="event-dot"></div>
+                <div class="event-info">
+                  <div class="event-name">Applications Open</div>
+                  <div class="event-date">January 15, 2026</div>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-dot"></div>
+                <div class="event-info">
+                  <div class="event-name">Entrance Assessments</div>
+                  <div class="event-date">March 1–15, 2026</div>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-dot"></div>
+                <div class="event-info">
+                  <div class="event-name">Offer Letters Sent</div>
+                  <div class="event-date">April 1, 2026</div>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-dot"></div>
+                <div class="event-info">
+                  <div class="event-name">Acceptance Deadline</div>
+                  <div class="event-date">May 15, 2026</div>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-dot"></div>
+                <div class="event-info">
+                  <div class="event-name">New Year Starts</div>
+                  <div class="event-date">September 1, 2026</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sidebar-card" style="margin-top:24px;">
+            <h3>💬 Need Help?</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:14px;">Our admissions team is happy to assist you through the application process.</p>
+            <p style="font-size:0.9rem;margin-bottom:6px;">📞 <strong>+1 (555) 234-5690</strong></p>
+            <p style="font-size:0.9rem;margin-bottom:6px;">✉️ <a href="mailto:admissions@greenwoodacademy.edu" style="color:var(--primary-light);">admissions@greenwoodacademy.edu</a></p>
+            <p style="font-size:0.85rem;color:var(--text-muted);margin-top:10px;">Mon–Fri  8:00 am – 4:00 pm</p>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="school-name">🎓 Greenwood Academy</div>
+          <p>Dedicated to providing quality education and fostering a love of learning since 1985.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Academics</h4>
+          <ul>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#">123 Education Lane</a></li>
+            <li><a href="tel:+15552345678">+1 (555) 234-5678</a></li>
+            <li><a href="mailto:info@greenwoodacademy.edu">info@greenwoodacademy.edu</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Greenwood Academy. All rights reserved.</span>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/admissions.js"></script>
+</body>
+</html>
