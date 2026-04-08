@@ -690,3 +690,172 @@ footer {
   to   { opacity: 1; transform: translateY(0); }
 }
 .fade-up { animation: fadeUp 0.5s ease both; }
+
+/* ---- Admissions Page ---- */
+.adm-info-strip {
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border);
+  padding: 18px 0;
+}
+.adm-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.adm-info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.adm-info-icon { font-size: 1.6rem; }
+.adm-info-item strong {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+.adm-info-item span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.adm-section { padding: 40px 0 60px; }
+
+.adm-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+.adm-card {
+  background: var(--bg-white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+.adm-card-header {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: var(--bg-white);
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.adm-card-header h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.adm-step-badge {
+  background: rgba(255,255,255,0.25);
+  color: var(--bg-white);
+  font-weight: 800;
+  font-size: 1rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.adm-card-body { padding: 24px; }
+
+.req { color: var(--accent); font-weight: 700; }
+
+.adm-note {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  background: var(--bg-light);
+  border-left: 3px solid var(--secondary);
+  padding: 10px 14px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 18px;
+}
+
+.doc-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+.checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--primary);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.declaration-check {
+  background: var(--bg-light);
+  border: 1px solid var(--border);
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.adm-submit-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.adm-required-note { font-size: 0.85rem; color: var(--text-muted); }
+.adm-submit-btn { padding: 14px 40px; font-size: 1rem; }
+
+.adm-success {
+  display: none;
+  background: var(--bg-white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 40px 32px;
+  text-align: center;
+  border-top: 4px solid #2e9e5a;
+}
+.adm-success-icon { font-size: 3rem; margin-bottom: 12px; }
+.adm-success h3 { font-size: 1.4rem; font-weight: 700; color: #1a6632; margin-bottom: 12px; }
+.adm-success p { color: var(--text-muted); margin-bottom: 8px; font-size: 0.95rem; }
+.adm-success a { color: var(--primary-light); }
+
+.adm-req-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.adm-req-list li {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  padding-left: 18px;
+  position: relative;
+  line-height: 1.5;
+}
+.adm-req-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #2e9e5a;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .adm-layout { grid-template-columns: 1fr; }
+  .adm-info-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .adm-info-grid { grid-template-columns: 1fr 1fr; }
+  .adm-submit-row { flex-direction: column; align-items: flex-start; }
+  .adm-submit-btn { width: 100%; text-align: center; }
+}

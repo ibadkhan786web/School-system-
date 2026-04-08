@@ -11,6 +11,7 @@ A complete multi-page school management website built with HTML, CSS and JavaScr
 | Students | `students.html` | Searchable student directory table with GPA, attendance and status |
 | Teachers | `teachers.html` | Faculty profile cards with subject and experience details |
 | Courses | `courses.html` | Subject catalogue cards with instructor and enrollment info |
+| Admissions | `admissions.html` | 4-step online application form for prospective students |
 | Contact | `contact.html` | Contact details and enquiry form |
 
 ## Structure
@@ -22,11 +23,13 @@ School-system-/
 ├── students.html     # Student directory
 ├── teachers.html     # Teacher/faculty listing
 ├── courses.html      # Course catalogue
+├── admissions.html   # Online student application form
 ├── contact.html      # Contact & enquiry form
 ├── css/
 │   └── style.css     # Responsive stylesheet (CSS variables, grid, flexbox)
 └── js/
-    └── main.js       # Mobile nav, animated counters, search filter, form handler
+    ├── main.js       # Mobile nav, animated counters, search filter, form handler
+    └── admissions.js # Admissions form validation and success handler
 ```
 
 ## Features
